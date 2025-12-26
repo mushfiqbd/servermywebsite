@@ -1,0 +1,212 @@
+{
+  "hero": {
+    "badge": "🚀 Full-Stack Bot & Automation Developer",
+    "title": "I Build Smart Bots & Automated Systems",
+    "titleHighlight": "That Make Businesses Money",
+    "subtitle": "Telegram Bots • AI Chatbots • Trading Systems • Web Apps",
+    "stats": [
+      {
+        "number": "30+",
+        "label": "Telegram Bots"
+      },
+      {
+        "number": "30+",
+        "label": "AI Chatbots"
+      },
+      {
+        "number": "20+",
+        "label": "Trading Systems"
+      },
+      {
+        "number": "4+",
+        "label": "Years Experience"
+      }
+    ]
+  },
+  "about": {
+    "name": "Md Moshfiqur Rahaman",
+    "role": "Telegram Bot Developer | AI Chatbot Engineer | Trading System Architect | Web App Developer",
+    "description1": "With over 3 years of experience in bot development and automation, I specialize in creating intelligent systems that drive business growth. My expertise spans across Telegram bots, AI-powered chatbots, automated trading systems, and full-stack web applications.",
+    "description2": "I've helped numerous businesses automate their operations, reduce costs, and increase revenue through custom-built solutions. From crypto startups to e-commerce brands, I deliver production-ready code that scales with your business.",
+    "highlights": [
+      {
+        "number": "3+",
+        "label": "Years Experience"
+      },
+      {
+        "number": "100+",
+        "label": "Projects Delivered"
+      },
+      {
+        "number": "50+",
+        "label": "Happy Clients"
+      }
+    ],
+    "features": [
+      {
+        "title": "Automation Expert",
+        "description": "Specialized in building scalable automation systems that reduce manual work and increase efficiency."
+      },
+      {
+        "title": "Real Results",
+        "description": "Focus on delivering solutions that generate measurable business value and ROI for clients."
+      },
+      {
+        "title": "Production Ready",
+        "description": "Every project is built with security, scalability, and long-term maintenance in mind."
+      }
+    ]
+  },
+  "contact": {
+    "email": "moonbd01717@gmail.com",
+    "phone": "+8801701259688",
+    "telegram": "@mushfiq.moon"
+  },
+  "hireMePlatforms": [
+    {
+      "id": 1,
+      "name": "Upwork",
+      "url": "https://www.upwork.com/freelancers/your-profile",
+      "icon": "briefcase",
+      "color": "#6fda44"
+    },
+    {
+      "id": 2,
+      "name": "Fiverr",
+      "url": "https://www.fiverr.com/your-profile",
+      "icon": "handshake",
+      "color": "#1dbf73"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "icon": "telegram",
+      "title": "Crypto Airdrop Bot",
+      "description": "A scalable Telegram bot for automated airdrop distribution with wallet verification, referral system, and comprehensive admin dashboard.",
+      "problem": "Crypto startups needed automated airdrop distribution to thousands of users",
+      "solution": "Built a scalable Telegram bot with wallet verification, referral system, and admin dashboard",
+      "techStack": [
+        "Python",
+        "Telegram API",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "result": "Processed 50K+ airdrop claims, reduced manual work by 95%",
+      "category": "Bot Development",
+      "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800&h=600&fit=crop",
+      "liveDemo": "https://t.me/your_airdrop_bot",
+      "liveVideo": "https://www.youtube.com/watch?v=example1",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "icon": "trading",
+      "title": "Copy Trading Platform",
+      "description": "Full-stack copy trading platform with real-time signal replication, advanced risk management, and comprehensive analytics dashboard.",
+      "problem": "Trading firm needed automated signal distribution and copy trading system",
+      "solution": "Developed full-stack platform with real-time signal replication, risk management, and analytics",
+      "techStack": [
+        "Node.js",
+        "React",
+        "Binance API",
+        "WebSocket",
+        "PostgreSQL"
+      ],
+      "result": "Enabled 1000+ traders, 30% increase in trading volume",
+      "category": "Trading Systems",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=600&fit=crop",
+      "liveDemo": "https://copytrading-demo.example.com",
+      "liveVideo": "https://www.youtube.com/watch?v=example2",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "icon": "ai",
+      "title": "AI Customer Support Bot",
+      "description": "Intelligent AI-powered chatbot with natural language processing, order tracking capabilities, and seamless handoff to human agents.",
+      "problem": "E-commerce brand overwhelmed with customer inquiries, high response time",
+      "solution": "Created AI-powered chatbot with NLP, order tracking, and seamless handoff to human agents",
+      "techStack": [
+        "Python",
+        "OpenAI API",
+        "Node.js",
+        "MongoDB",
+        "Telegram API"
+      ],
+      "result": "80% query resolution rate, 70% reduction in support tickets",
+      "category": "AI Chatbots",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop",
+      "liveDemo": "https://ai-chatbot-demo.example.com",
+      "liveVideo": "https://www.youtube.com/watch?v=example3",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "icon": "restaurant",
+      "title": "Restaurant Booking System",
+      "description": "Comprehensive Telegram bot for restaurant table booking with real-time availability, integrated payment processing, and admin management panel.",
+      "problem": "Restaurant chain needed automated table booking and order management",
+      "solution": "Built Telegram bot with real-time availability, payment integration, and admin panel",
+      "techStack": [
+        "Node.js",
+        "Telegram API",
+        "Stripe",
+        "Firebase",
+        "React"
+      ],
+      "result": "40% increase in bookings, improved customer satisfaction",
+      "category": "Bot Development",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop",
+      "liveDemo": "https://t.me/restaurant_booking_bot",
+      "liveVideo": "https://www.youtube.com/watch?v=example4",
+      "featured": true
+    },
+    {
+      "id": 5,
+      "icon": "trading",
+      "title": "Automated Trading Bot",
+      "description": "Advanced cryptocurrency trading bot with custom strategy backtesting, real-time risk management, and 24/7 automated execution.",
+      "problem": "Crypto trader needed 24/7 automated trading with custom strategies",
+      "solution": "Developed advanced trading bot with backtesting, risk management, and real-time execution",
+      "techStack": [
+        "Python",
+        "Binance API",
+        "WebSocket",
+        "PostgreSQL",
+        "Telegram API"
+      ],
+      "result": "15% monthly ROI, fully automated trading operations",
+      "category": "Trading Systems",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=600&fit=crop",
+      "liveDemo": "https://trading-bot-demo.example.com",
+      "liveVideo": "https://www.youtube.com/watch?v=example5",
+      "featured": true
+    },
+    {
+      "id": 6,
+      "icon": "crm",
+      "title": "SaaS CRM Bot",
+      "description": "Comprehensive CRM bot for automated lead management, customer onboarding, pipeline tracking, and seamless integrations.",
+      "problem": "SaaS company needed automated lead management and customer onboarding",
+      "solution": "Created comprehensive CRM bot with pipeline management, notifications, and integrations",
+      "techStack": [
+        "Node.js",
+        "Telegram API",
+        "REST APIs",
+        "PostgreSQL",
+        "React"
+      ],
+      "result": "Streamlined sales process, 50% faster lead conversion",
+      "category": "Bot Development",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
+      "liveDemo": "https://crm-bot-demo.example.com",
+      "liveVideo": "https://www.youtube.com/watch?v=example6",
+      "featured": true
+    }
+  ],
+  "admin": {
+    "username": "admin",
+    "password": "admin123"
+  }
+}
